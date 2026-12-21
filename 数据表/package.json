@@ -22,7 +22,7 @@
     "test": "mocha ./test/test.js"
   },
   "dependencies": {
-    "glob": "3.2.9",
+    "glob": "14.0.6",
     "minimatch": "~0.2.14",
     "moment": "^2.10.2",
     "node-xlsx": "~0.4.0"
